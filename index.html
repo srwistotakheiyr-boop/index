@@ -1,0 +1,1717 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+    *{
+        /* outline: 1px solid red !important; */
+        padding: 0;
+        margin: 0;
+    }
+    @import url('https://fonts.googleapis.com/css2?family=Kanit:wght@300;400;700&display=swap');
+    .body{
+        position: relative;
+        background-image: url(image/sea\ world\ 2.jpg);
+        max-width: 100%;
+        max-height: 100%;
+        overflow-x: hidden;
+        overflow-y: hidden;
+        background-size: cover;
+        background-attachment: fixed; 
+        background-position: center;
+        font-family: 'MyCustomFont', 'Kanit', 'Sarabun', 'Helvetica Neue', 'Arial', sans-serif;
+        /* line-height: 1.6; */
+    }
+    .body-for-content{
+        position: relative;
+        background-image: url(image/sea\ world\ 2.jpg);
+        max-width: 100%;
+        min-height: 100vh;
+        overflow-x: hidden;
+        overflow-y: auto;
+        background-size: cover;
+        background-attachment: fixed; 
+        background-position: center;
+    }
+    header{
+        /* background: transparent; */
+        color: white;
+        font-size: 20px;
+        padding: 20px;
+    }
+    /* smartphone */
+    @media(max-width:400px){
+        body{
+            max-width: 400px;
+            max-height: 100%;
+        }
+        .for-content .conten-animal{
+            width: 95%;
+            height: 100%;
+            margin: 8px;
+            /* color: rgb(255, 0, 0); */
+        }
+        .for-content .conten-animal p{
+            margin: 3px;
+            font-size: 10px;
+        }
+        .display{
+            width: 30%;
+            height: auto;
+        }
+        nav .choose{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            width: auto;
+            height: auto;
+            backdrop-filter: blur(100px);
+        }
+        nav .choose button{
+            padding: 10px;
+            border-right: none;
+            border-top: none;
+            border-bottom: none;
+            border-left: 2px solid rgb(170, 170, 170);
+            color: white;
+            text-decoration: none;
+            backdrop-filter: blur(20px);
+            cursor: pointer;
+        }
+        img{
+            width: 100%;
+            height: 100%;
+        }
+        .box-content-img{
+            display:flex;
+            justify-content: center;
+            /* border: 2px solid white; */
+            /* margin-top: 30px; */
+        }
+    .box-section .box-img .content{
+        width: 100%;
+        height: 100%;
+    }
+    .box-section h2{
+        font-size: 10px;
+    }
+    .conten-animal .box-content-animal{
+        padding: 0;
+    }
+    .box-about .about-content .text-about-content{
+        border: 2px solid rgb(255, 255, 255);
+        width: 70%;
+        margin-left: 10%;
+        height: auto;
+        border-radius: 20px;
+        padding: 20px;
+        backdrop-filter: blur(5px);
+    }
+    .box-img .text-h3 h3{
+        padding-left: 0;
+        padding-top: 0;
+        /* border: 2px solid white; */
+        width: 100%;
+        height: 100%;
+        margin-top: 10px;
+        justify-content: center;
+    }
+    .box-img .img-whale-shark img{
+        width: 140%;
+        height: 100%;
+    }
+    .box-move1 .box-section{
+        display: block;
+        justify-content: center;
+        width: 100%;
+        /* border: 2px solid white; */
+    }
+    .box-move1 .box-section .box-img{
+        display: flex;
+        justify-content: center;
+        border: 2px solid rgb(255, 0, 0);
+        margin-bottom: 10%;
+        border-radius: 20px;
+        padding-bottom: 10px;
+        width: 100%;
+    }
+    .box-text2 .text-2{
+        display: none;
+    }
+    .box-move1 .box-section .text-h2{    
+        width: 50%;
+        height: auto;
+        margin-left: 20px;
+        margin-top: 5px;
+        font-size: .6rem;
+        justify-content: center;
+        color: rgb(255, 255, 255);
+        line-height: 1.6;
+    }
+    .box-move1 .line{
+        display: none;
+    }
+    .box-move1 .text-title-h2{
+        margin-bottom: 30px;
+    }
+    .box-move1 .box-text-width-500{
+        margin-top: 10px;
+    }
+    .box-move1 .text-width-500{
+        display: flex;
+        justify-content: center;
+        color: white;
+    }
+    .text .text-wodth-auto{
+        display: none;
+    }
+    .about-content .text-h1-width-400{
+        display: flex;
+        justify-content: center;
+        font-size: 1rem;
+        color: white;
+    }
+    .about-content .title-about{
+        display: none;
+    }
+    .about-content .text-h2-width-400{
+        display: flex;
+        justify-content: center;
+        color: white;
+        font-size: .9rem;
+    }
+    .box-Creator .text-h1-width-400{
+        display: flex;
+        justify-content: center;
+        color: white;
+        font-size: 1.2rem;
+    }
+    .about-content .text-h2-width-auto{
+        display: none;
+    }
+    .text-about-content .text-h3-width-auto{
+        display: none;
+    }
+    .box-move1 .box-section .box-img{
+        width: 80%;
+        height: auto;
+    }
+    .main-body .box-move1 .box-section .box-img .content{
+        margin-top: 10%;
+        /* margin-bottom: 0; */
+        width: 40%;
+        height: 40%;
+        /* border: 2px solid white; */
+    }
+    .box-img .text-h3{
+        margin-left: -20px;
+    }
+    .main-body .box-move1 .box-section .box-img .content-shark{
+        margin-top: 15%;
+        margin-bottom: 0;
+        width: 40%;
+        height: 40%;
+    }
+    .text-about-content .text-about{
+        margin: 10px;
+        /* border: 2px solid red; */
+        width: 90%;
+
+    }
+    .contener-Creator .text-title-box-Creator{
+        display: none;
+    }
+    .contener-Creator .text-h3-width-400{
+        display: flex;
+        justify-content: center;
+        font-size: .9rem;
+        color: white;
+    }
+    .about-content .title-about-h1-width-400{
+        display: unset;
+        display: flex;
+        color: rgb(255, 255, 255);
+        font-size: 1.2rem;
+        justify-content: center;
+    }
+    .box-content-animal .box-content-title-width-400{
+        display: unset;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        color: rgb(255, 255, 255);
+    }   
+    }
+
+
+    @media(max-width:500px){
+        body{
+            overflow-y: scroll;
+        }
+        .for-content .box-animal{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 99%;
+        height: auto;
+        margin-right: 10px;
+    }
+    .box-content-animal .box-content-img{
+        margin-left: 15%;
+        width: 70%;
+        height: auto;
+    }
+    .box-content-animal .box-content{
+        width: 80%;
+        height: 90%;
+    }
+    .about-content .text-about-content{
+        border: 2px solid white;
+        width: 80%;
+        margin-left: 28px;
+        height: auto;
+        border-radius: 20px;
+        backdrop-filter: blur(5px);
+    }
+    section .box-text-content-to-held{
+        margin-left: 0;
+    }
+    .box-text-content-to-held .box-text-to-held{
+        margin-left: 10px;
+    }
+    .box-move1 .text{
+        font-size: .9rem;
+        margin-left: 15px;
+    }
+    .main-body .box-move1{
+        transform: translateX(-10px);
+    }
+    .box-move1 .box-section .box-img .content{
+        /* margin-top: 1%; */
+        margin-bottom: 0;
+        width: 40%;
+        height: 40%;
+        /* border: 2px solid white; */
+    }
+    .box-img .text-h3{
+        margin-left: -20px;
+    }
+    .box-move1 .box-section .box-img .content-shark{
+        margin-top: 20px;
+        margin-bottom: 0;
+        width: 40%;
+        height: 40%;
+    }
+    .text-h3{
+        display: none;
+        /* justify-content: center; */
+    }
+    .box-move1 .box-section{
+        display: block;
+        justify-content: center;
+        /* border: 2px solid white; */
+        width: 100%;
+        margin-left: 5px;
+    }
+    .box-move1 .box-section .box-img{
+        display: flex;
+        justify-content: center;
+        border: 2px solid rgb(255, 255, 255);
+        margin-bottom: 15%;
+        border-radius: 20px;
+        backdrop-filter: blur(10px);
+        /* margin-right: 20px; */
+        /* padding: 10px; */
+        width: 75%;
+    }
+    .box-img .box-section .img-whale-shark img{
+        width: 140%;
+        height: 120%;
+        margin-top: 5%;
+    }
+    .box-text2 .text-2{
+        display: none;
+    }
+    .box-move1 .text-h2{
+        display: unset;
+        width: 80%;
+        height: auto;
+        line-height: 1.7;
+        margin-left: 20px;
+        font-size: .5rem;
+        justify-content: center;
+        color: white;
+    }
+    .box-move1 .line{
+        display: none;
+    }
+    .box-move1 .text-title-h2{
+        margin-bottom: 30px;
+    }
+    .box-move1 .box-text-width-500{
+        margin-top: 10px;
+    }
+    .box-move1 .text-width-500{
+        display: flex;
+        justify-content: center;
+        color: white;
+    }
+    .text .text-wodth-auto{
+        display: none;
+    }
+    .about-content .text-h1-width-400{
+        display: flex;
+        justify-content: center;
+        font-size: 1rem;
+        color: white;
+    }
+    .about-content .title-about{
+        display: none;
+    }
+    .about-content .text-h2-width-400{
+        display: flex;
+        justify-content: center;
+        color: white;
+        font-size: .9rem;
+    }
+    .about-content .text-h2-width-auto{
+        display: none;
+    }
+    .text-about-content .text-h3-width-auto{
+        display: none;
+    }
+    .box-move1 .box-section .box-img{
+        width: 80%;
+        height: 60%;
+
+    }
+    .box-move1 .box-section .box-img .content{
+        margin-top: 20px;   
+        margin-bottom: 20px;
+        margin-left: 10px;
+        width: 60%;
+        /* height: auto; */
+        /* border: 2px solid white; */
+    }
+    .box-img .text-h3{
+        margin-left: -20px;
+    }
+    .box-move1 .box-section .box-img .content-shark{
+        margin-top: 10%;
+        margin-bottom: 0;
+        margin-left: 10px;
+        width: 60%;
+        /* height: auto; */
+    }
+    .for-content .text-title-animal{
+        display: none;
+    }
+    .for-content .text-animal-width-500{
+        display: flex;
+        justify-content: center;
+        color: white;
+    }
+    .text-about-content .text-about{
+        margin-right: 10px;
+    }
+    .box-content-animal .box-content-title{
+        display: none;
+    }
+    .box-content-animal .box-content-title-width-400{
+        display: unset;
+        display: flex;
+        justify-content: center;
+        text-align: center;
+        color: white;
+    }
+    .box-about .about-content .title-about-h1-width-400{
+        display: unset;
+        display: flex;
+        color: white;
+        font-size: 1.2rem;
+        justify-content: center;
+        /* margin-left: 4px; */
+    }
+    }
+    .title-h{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .title-p{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .choose{
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        height: 50%;
+        border: 2px solid rgb(255,255,255,0.5);
+        backdrop-filter: blur(100px);
+    }
+    .choose button{
+        padding: 25px;
+        border-right: none;
+        border-top: none;
+        border-bottom: none;
+        border-left: 2px solid rgb(170, 170, 170);
+        color: white;
+        text-decoration: none;
+        background: transparent;
+        backdrop-filter: blur(20px);
+        cursor: pointer;
+    }
+    .choose button:hover{
+        text-decoration: underline;
+        box-shadow: 10px 10px 10px rgba(170, 170, 170,0.1);
+    }
+    .box-section{
+        display: flex;
+        justify-content: space-around;
+    }
+    .box-img{
+        justify-content: center;
+        margin-left: 40px;
+        margin-right: 40px;
+    }
+    .box-img h3{
+        display: flex;
+        justify-content: space-between;
+        padding-left: 60px;
+        padding-top: 20px;
+        color: rgb(255, 255, 255);
+    }
+    .box-img .content{
+        border: solid rgb(255, 255, 255,0.5);
+        border-radius: 30px; 
+        overflow: hidden;
+        height: 75%;
+    }
+    .content-shark{
+        border: solid rgb(255, 255, 255,0.5);
+        border-radius: 30px;
+        overflow: hidden;
+        height: 75%;
+    }
+    .text{
+        margin-top: 10px;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        font-size: 1.5rem;
+        color: white;
+    }
+    .box-text2{
+        display: flex;
+        justify-content: space-around;
+        margin-top: 10px;
+        width: 100%;
+    }
+    .text-2{
+        color: white;
+        width: 30%;
+        text-align: justify;
+    }
+    .box-move2{  
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .box-move1{
+        transform: scale(1);
+        transform: translateX(0px);
+        transition: transform ease 0.5s;
+     }
+    .move-1{
+        position: absolute;
+        transform: translateX(0%);
+        transition: transform 0.5s ease;
+    }
+    .move-2{
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .box-move3{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .move-3{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .box-move4{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .move-4{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .box-move5{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .move-5{
+        /* display: none; */
+        position: absolute;
+        transform: translateX(180%);
+        transition: transform ease 0.5s;
+    }
+    .active{
+        /* display: none; */
+        transform: translateX(-180%);
+        transition: transform ease 0.5s;
+    }
+    .main-body{
+        justify-content: center;
+    }
+    .main-body-fix{
+        display: flex;
+        justify-content: center;
+    }
+    .conten-animal{
+        display: flex;
+        justify-content: center;
+        backdrop-filter: blur(3px);
+        width: 100%;
+        height: auto;
+    }
+    .box-content-animal{
+        width: 80%;
+        height: 100%;
+        border: 1px solid rgb(255, 255, 255,0.5);
+    }
+    .box-content-title{
+        display: flex;
+        justify-content: center;
+        color: white;
+        margin-top: 10px;
+    }
+    .box-content-img{
+        display:flex;
+        justify-content: center;
+        margin-top: 30px;
+        margin-bottom: 20px;
+
+    }
+    .box-content{
+        margin-left: 20px;
+        margin-bottom: 20px;
+        width: 96%;
+        height: auto;
+    }
+    .box-img-content{
+        border: 2px solid white;
+        width: 100%;
+        height: auto;
+    }
+    .text-title-animal{
+        display: flex;
+        justify-content: center;
+        color: white;
+        margin-top: 20px;
+    }
+    .text-title-animal h3{
+        margin-top: 40px;
+        color: white;
+    }
+    .text-title-animal-h2{
+        display: flex;
+        justify-content: center;
+        color: white;
+        margin-top: 80px;
+    }
+    .text-title-h2{
+        display: flex;
+        justify-content: center;
+        margin-top: 10px;   
+    }
+    .contener-Creator{
+        display: flex;
+        justify-content: center;
+    }
+    .box-Creator{
+        width: 100%;
+        height: auto;
+        border: 2px solid rgb(255, 255, 255,0.5);
+        border-radius: 20px;
+        margin-top: 20px;
+        margin-bottom: 20px;
+        padding-top: 20px;
+        padding-left: 40px;
+        padding-right: 40px;
+        backdrop-filter: blur(30px);
+        box-shadow: 0 0 20px rgba(0, 0, 0, 2);
+    }
+    .text-title-box-Creator{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+        color: white;
+    }
+    .text-title-Creator{
+        display: flex;   
+        justify-content: center;
+        color: white;
+    }
+    .text-title-Creator{
+        display: flex;
+        justify-content: center;
+        color: white;
+        margin-top: 20px;
+        margin-bottom: 20px;
+    }
+    .name-Creator{
+        line-height: 1.6;
+        color: white;
+    }
+    .box-about{
+        display: flex;  
+        justify-content: center;
+        width: 600%;
+        height: 100%;
+    }
+    .flix{
+        display: flex;
+        justify-content: center;
+    }
+    .about-content{
+        margin-top: 10px;
+        padding: 20px;
+    }
+    .title-about{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+        color: white;
+    }
+    .title-about-h1{
+        display: flex;
+        justify-content: center;
+        margin-bottom: 20px;
+        margin-top: 60px;
+    }
+    .text-about{
+        width: 100%;
+        height: auto;
+        padding-left:20px ;
+        line-height: 2;
+        color: white;
+    }
+    .text-about-content{
+        border: 2px solid rgb(255, 255, 255);
+        width: 90%;
+        height: auto;
+        border-radius: 20px;
+        padding: 20px;
+        margin-top: 20px;
+        margin-left: 4%;
+        backdrop-filter: blur(20px);
+    }
+    .box-animal{
+        border: 2px solid white;
+        border-radius: 20px;
+        width: 99%;
+        height: auto;
+        margin-top: 10px;
+        /* margin-left: 3px; */
+        margin-bottom: 40px;
+        overflow: hidden;
+    }
+    .for-content{
+        width: 100%;
+    }
+    .box-text-to-held{
+        width: 95%;
+        height: auto;
+        margin-left: 25px;
+        margin-bottom: 20px;
+    }
+    .box-text-content-to-held{
+        display: flex;
+        justify-content: center;
+        width: 99%;
+        margin-left: 5px;
+        margin-top: 20px;
+        margin-bottom: 40px;
+        height: auto;
+        backdrop-filter: blur(20px);
+        border: 2px solid white;
+        border-radius: 20px;
+    }
+    .name-text-content-to-held{
+        display: flex;
+        justify-content: center;
+        color: white;
+        margin-bottom: 20px;
+        margin-top: 20px;
+    }
+    .overflow_x_none{
+        overflow-x: hidden;
+        overflow-y: auto;
+        max-width: 100%;
+        position: relative;
+    }
+    .overflow_y_auto{
+        overflow-x: hidden;
+        overflow-y: hidden;
+        max-width: 100%;
+        position: relative;
+    }
+    .text-h2{
+        display: none;
+    }
+    .text-width-500{
+        display: none;
+    }
+    .text-h1-width-400{
+        display: none;
+    }
+    .text-h2-width-400{
+        display: none;
+    }
+    .text-animal-width-500{
+        display: none;
+    }
+    .text-h3-width-400{
+        display: none;
+    }
+    .title-about-h1-width-400{
+        display: none;
+    }
+    .box-content-title-width-400{
+        display: none;
+    }
+</style>
+<body class="body body-for">
+    <div class="overflow_x_none overflow-y">
+        <header>
+        <div class="title-h">
+            <h2>เว็บไซว์สัตว์ที่ใกล้สูญพันธุ์</h2>
+        </div>
+        <div class="title-p">
+            <p>เรียนรู้และป้องกันเพื่อลดการสูญพันธุ์</p>
+        </div>
+    </header>
+    <nav>
+        <div class="choose">
+            <button class="home">หน้าหลัก</button>
+            <button class="about">เกี่ยวกับ</button>
+            <button class="content">สัตว์ที่ใกล้สูญพันธุ์</button>
+            <button class="Creator">ผู้จัดทำ</button>
+            <button class="Reference" style="border-right: 2px solid rgb(170, 170, 170);">แหล่งที่มา</button>
+        </div>
+    </nav>
+    <main class="main-body main">
+        <main class="box-move1">
+            <div class="text">
+                <p class="text-wodth-auto">โครงการนี้ถูกสร้างขึ้นเพื่อการเรียนรู้และป้องกันการสูญพันธุ์ของสัตว์ใต้น้ำ</p>
+            </div>
+            <div class="box-text-width-500">
+                <p class="text-width-500">โครงการนี้ถูกสร้างขึ้นเพื่อการเรียนรู้และป้องกัน</p>
+                <p class="text-width-500">การสูญพันธุ์ของสัตว์ใต้น้ำ</p>
+            </div>
+            <div>
+                <div class="text-title-h2">
+                    <h2 style="color: rgb(206, 246, 255);">ตัวอย่างสัตน้ำใกล้สูญพันธุ์</h2>
+                </div>
+            <div class="box-section">
+                <section class="box-img">
+                    <section class="content">
+                        <img src="image/payoon.jpg" alt="" width="170px" height="170px">
+                    </section>
+                    <div class="text-h3">
+                        <h3>พะยูน</h3>
+                    </div>
+                    <div class="text-h2">
+                        <h2>แต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทร</h2>
+                    </div>
+                </section>
+                <section class="box-img">
+                    <section class="content-shark img-whale-shark">
+                        <img src="image/whals sharck.jpg" alt="" width="170px" height="170px">
+                    </section>
+                    <div class="text-h3">
+                        <h3>ฉลามวาฬ</h3>
+                    </div>
+                    <div class="text-h2">
+                        <h2>ปลาฉลามวาฬเป็นปลาที่ใหญ่ที่สุดในโลกแต่ก็ได้รับผลกระทบจากฝีมือมนุษย์เช่นกัน โดยปกติฉลามวาฬจะพบได้ในทะเลเขตร้อนทั่วโลกท้องทะเลภูมิภาคเอชียขแปซิฟิกประมาณร้อยล่ะ75 อีกรเอยละ 25 พบในมหาสมุทรแอตติกการประเมิณข้อมูลในช่วง 75 ปีที่ผ่านมา ฉลามวาฬที่พบในเขตเอเชีย-แปซิฟิก ลดลงถึงร้อยล่ะ 63 และถูกให้อยู่ในระดับใกล้สูญพันธุ์ตามเกณฑ์ของ IUCN</h2>
+                    </div>
+                </section>
+            </div>
+            </div>
+            <hr class="line" style="border: 1.5px solid white;">
+            <div class="box-text2">
+                <div class="text-2">
+                    <h2>พะยูน</h2>
+                    <p>แต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทรแต่ก่อนพะยูนพบได้มากในท้องทะเลน่านน้ำเขตอบอุ่นของมหาสมุทร</p>
+                </div>
+                <div class="text-2">
+                    <h2>ปลาฉลามวาฬ</h2>
+                    <p>ยักษ์ใหญ่ใจดีที่เป็นดัชนีชี้วัดความอุดมสมบูรณ์มักถูกรบกวนโดยการท่องเที่ยวที่ใกล้ชิดเกินไปจนทำให้พฤติกรรมเปลี่ยน หรือถูกเรือชนเป็นแผลเหวอะหวะ</p>
+                </div>
+            </div>
+        </main>
+        <main class="box-move2 move-2">
+            <section class="flix">
+                <section class="box-about">
+                    <section class="about-content">
+                        <div class="title-about">
+                            <h1>เว็บไซว์นี้เกี่ยวกับการให้ความรู้เกี่ยวกับสัตว์ใต้น้ำที่ใกล้สูญพันธุ์</h1>
+                        </div>
+                        <h1 class="text-h1-width-400">เว็บไซว์นี้เกี่ยวกับการให้ความรู้เกี่ยวกับ</h1>
+                        <h1 class="text-h1-width-400">สัตว์ใต้น้ำที่ใกล้สูญพันธุ์</h1>
+                        <div class="title-about">
+                            <h1>และวิธีช่วยสัตว์เหล่านั้น</h1>
+                        </div>
+                        <div class="text-about-content">
+                            <div>
+                                <h2 class="text-h2-width-auto" style="margin-bottom: 10px; color: white;">
+                                สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ในไทยและทั่วโลก (2026)
+                            </h2>
+                            </div>
+                            <h2 class="text-h2-width-400">สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์</h2>
+                            <h2 class="text-h2-width-400">ในไทยและทั่วโลก (2026)</h2>
+                            <h3 class="text-h3-width-auto" style="color: white;">
+                                จากรายงานของ IUCN Red List และองค์กรอนุรักษ์ระดับสากล พบว่ากว่า 28% ของสายพันธุ์ที่ถูกสำรวจทั้งหมดกำลังเสี่ยงต่อการสูญพันธุ์ โดยกลุ่มสัตว์น้ำที่น่ากังวลที่สุด ได้แก่:
+                            </h3>
+                            <h2 class="text-h2-width-400" style="margin-top: 20px; margin-bottom: 10px;">จากรายงานของ IUCN Red List และองค์กรอนุรักษ์ระดับสากล พบว่ากว่า 28%ของสายพันธุ์ที่ถูกสำรวจทั้งหมดกำลังเสี่ยงต่อการสูญพันธุ์ โดยกลุ่มสัตว์น้ำที่น่ากังวลที่สุดได้แก่:</h2>
+                            <div class="text-about">
+                                <ul>
+                                <li>ฉลามและปลากระเบน: ประมาณ 38% ของสายพันธุ์ทั่วโลกอยู่ในภาวะอันตราย ล่าสุดในปี 2026 มีการระบุพื้นที่คุ้มครองสำคัญ (ISRAs) กว่า 816 แห่งทั่วโลกเพื่อช่วยฟื้นฟูประชากร โดยเฉพาะ ปลาฉลามกบ (Sawfish) และ ปลากระเบนท้องน้ำ (Guitarfish) ที่อยู่ในขั้นวิกฤต</li>
+                                <li>แนวปะการัง: กว่า 44% กำลังเผชิญกับสภาวะฟอกขาวและตายลงจากอุณหภูมิน้ำทะเลที่สูงขึ้น</li>
+                                <li>ปลาน้ำจืด: 1 ใน 4 ของสายพันธุ์ปลาน้ำจืดทั่วโลกเสี่ยงสูญพันธุ์ เนื่องจากมลพิษ การสร้างเขื่อน และภาวะโลกร้อนที่ทำให้น้ำแห้งขอดหรืออุณหภูมิเปลี่ยน</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+        </main>
+        <main class="box-move3 move-3">
+            <section class="flix">
+                <section class="box-about">
+                    <section class="about-content">
+                        <div class="title-about">
+                            <h1>สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ในประเทศไทยและทั่วโลก</h1>
+                        </div>
+                        <h1 class="title-about-h1-width-400">สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์</h1>
+                        <h1 class="title-about-h1-width-400">ในประเทศไทยและทั่วโลก</h1>
+                        <div class="title-about">
+                            <h1>สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ในไทย</h1>
+                        </div>
+                        <h1 class="title-about-h1-width-400" style="margin-top: 40px;">สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ในไทย</h1>
+                        <div class="text-about-content">
+                            <h2 class="text-h2-width-auto" style="margin-bottom: 10px; color: white;">
+                                วิกฤตสัตว์น้ำไทยปี 2569: เมื่อบ้านของสัตว์ทะเลไทยไม่เหมือนเดิม
+                            </h2>
+                            <h2 class="text-h1-width-400">วิกฤตสัตว์น้ำไทยปี 2569: เมื่อบ้านของสัตว์ทะเลไทยไม่เหมือนเดิม</h2>
+                            <h3 class="text-h3-width-auto" style="color: white;">
+                                สถานการณ์ในไทยปัจจุบันอยู่ในขั้น "เฝ้าระวังสูงสุด" โดยมีประเด็นสำคัญที่ต้องรับมือคือ
+                            </h3>
+                            <h3 class="text-h2-width-400" style="margin-top: 10px;">สถานการณ์ในไทยปัจจุบันอยู่ในขั้น "เฝ้าระวังสูงสุด" โดยมีประเด็นสำคัญที่ต้องรับมือคือ</h3>
+                            <div class="text-about">
+                                <ul>
+                                    <li>วิกฤตหญ้าทะเลและพะยูน: พื้นที่หญ้าทะเลในอันดามันลดลงอย่างฮวบฮาบจากตะกอนและการเปลี่ยนสภาพภูมิอากาศ ส่งผลให้พะยูนตายจากการขาดสารอาหารและต้องอพยพหาที่อยู่ใหม่ ซึ่งเสี่ยงต่อการถูกเรือชนหรือติดอวนประมงได้ง่ายขึ้น</li>
+                                    <li>การฟื้นฟูสัตว์น้ำหายากโดยมนุษย์: กรมประมงไทยมีความก้าวหน้าอย่างมากในการเพาะพันธุ์สัตว์น้ำที่แทบจะหายไปจากธรรมชาติ เช่น ปลายี่สกไทย และปลาป่า (Native species) ต่างๆ โดยมีการปล่อยคืนสู่แหล่งน้ำธรรมชาติครั้งใหญ่เพื่อรักษาความหลากหลายทางชีวภาพ</li>
+                                    <li>ภัยคุกคามจากขยะพลาสติกและสารเคมี: ขยะพลาสติกยังคงเป็นสาเหตุการตายอันดับหนึ่งของสัตว์ทะเลหายาก (เต่ามะเฟือง, วาฬบรูด้า) ประกอบกับปัญหาการรั่วไหลของน้ำเสียจากอุตสาหกรรมในลุ่มน้ำสำคัญที่กระทบต่อสัตว์น้ำจืดขนาดใหญ่อย่างปลากระเบนราหู</li>
+                                    <li>ความสำเร็จของพื้นที่คุ้มครอง: มาตรการ "ปิดอ่าว" และการประกาศเขตอุทยานทางทะเลเริ่มส่งผลดี โดยพบการกลับมาวางไข่ของเต่าทะเลในหลายพื้นที่เพิ่มขึ้น และจำนวนฉลามวาฬที่พบในแหล่งท่องเที่ยวมีแนวโน้มคงที่จากการบังคับใช้กฎหมายการท่องเที่ยวอย่างเข้มงวด</li>
+                                </ul>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+            <section class="flix">
+                <section class="box-about">
+                    <section class="about-content">
+                        <div class="title-about">
+                            <h1>สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ทั่วโลก</h1>
+                        </div>
+                        <h1 class="title-about-h1-width-400">สถานการณ์สัตว์ใต้น้ำใกล้สูญพันธุ์ทั่วโลก</h1>
+                        <div class="text-about-content">
+                            <h2 class="text-h2-width-auto" style="margin-bottom: 10px; color: white;">
+                                วิกฤตมหาสมุทรโลกปี 2569: การต่อสู้ในระดับพรมแดนสากล
+                            </h2>
+                            <h2 class="text-h1-width-400">วิกฤตมหาสมุทรโลกปี 2569: การต่อสู้ในระดับพรมแดนสากล</h2>
+                            <h3 class="text-h3-width-auto" style="color: white;">
+                                ในระดับโลก มหาสมุทรกำลังเผชิญกับการเปลี่ยนแปลงในระดับโครงสร้างที่ส่งผลกระทบต่อสัตว์น้ำทุกชนิด:
+                            </h3>
+                            <h3 class="text-h2-width-400" style="margin-top: 10px;">ในระดับโลก มหาสมุทรกำลังเผชิญกับการเปลี่ยนแปลงในระดับโครงสร้างที่ส่งผลกระทบต่อสัตว์น้ำทุกชนิด:</h3>
+                            <div class="text-about">
+                                <ul>
+                                <li>ภาวะทะเลเดือดและการสูญเสียปะการัง: คลื่นความร้อนในทะเล (Marine Heatwaves) ที่เกิดขึ้นถี่ขึ้นส่งผลให้แนวปะการังทั่วโลก (ฐานรากของระบบนิเวศ) เสี่ยงต่อการล่มสลาย ซึ่งกระทบต่อสัตว์ทะเลกว่า 25% ของโลกที่ต้องพึ่งพาสิ่งมีชีวิตในแนวปะการัง</li>
+                                <li>ความพยายามอนุรักษ์ผ่านสนธิสัญญาสากล: การเริ่มต้นบังคับใช้ "สนธิสัญญาทะเลหลวง" (BBNJ Agreement) ถือเป็นจุดเปลี่ยนประวัติศาสตร์ที่ทำให้พื้นที่ทะเลนอกเขตอำนาจรัฐได้รับความคุ้มครอง ช่วยลดการทำประมงผิดกฎหมายที่คุกคามวาฬและฉลามสายพันธุ์หายาก</li>
+                                <li>ภัยคุกคามใหม่จากการขุดเจาะทะเลลึก: โลกกำลังเผชิญกับข้อขัดแย้งเรื่องการทำเหมืองใต้ทะเลลึก ซึ่งนักวิทยาศาสตร์เตือนว่าอาจทำให้สิ่งมีชีวิตในทะเลลึกที่มนุษย์ยังไม่รู้จักสูญพันธุ์ไปก่อนที่จะถูกค้นพบ รวมถึงกระทบต่อสัตว์ที่ใช้คลื่นเสียงในการสื่อสาร</li>
+                                <li>นวัตกรรม AI เพื่อการอนุรักษ์: มีการนำเทคโนโลยีขั้นสูงมาใช้ในระดับสากลมากขึ้น เช่น ระบบเตือนภัยล่วงหน้าเพื่อป้องกันเรือชนวาฬ การใช้ดาวเทียมตรวจจับการทำประมงเถื่อน และการใช้โดรนใต้水สำรวจประชากรวากีตาที่เหลืออยู่น้อยนิด</li>
+                            </ul>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+            <section class="flix-content">
+            <section class="for-content">
+                <div class="text-title-animal">
+                    <h2>ตัวอย่างสัตว์น้ำใกล้สูญพันธุ์ทั้งในไทยและทั่วโลก</h2>
+                </div>
+                <h2 class="text-animal-width-500" style="margin-top: 20px;">ตัวอย่างสัตว์น้ำใกล้สูญพันธุ์</h2>
+                <h2 class="text-animal-width-500" style="margin-bottom: 20px;">ทั้งในไทยและทั่วโลก</h2>
+                <div class="text-title-animal">
+                    <h2>สัตว์น้ำใกล้สูญพันธุ์ในไทย</h2>
+                </div>
+                <section>
+                    <section class="box-animal">
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Dugong w.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">พะยูน (Dugong)
+                                        ลักษณะ: สัตว์เลี้ยงลูกด้วยนมในทะเลขนาดใหญ่ กินหญ้าทะเลเป็นอาหารหลัก
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: ปัจจุบันแหล่งอาหารหลักอย่าง หญ้าทะเล กำลังเสื่อมโทรมและตายเป็นวงกว้างจากตะกอนและการเปลี่ยนของกระแสน้ำระบุว่าพะยูนต้องอพยพย้ายถิ่นและมักไปติด เครื่องมือประมง เช่น อวนปลากระเบน ทำให้จมน้ำตาย</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400 " style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Mekong Giant Catfish.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลาบึก (Mekong Giant Catfish)
+                                        ลักษณะ: ปลาน้ำจืดไม่มีเกล็ดที่มีขนาดใหญ่ที่สุดในโลก (น้ำหนักตัวอาจถึง 300 กก.)
+                                    </p>
+                                    <p style="color: white; margin-top: 10px; margin-bottom: 40px;">รายละเอียดวิกฤต: การสร้างเขื่อน ขวางกั้นแม่น้ำโขงทำลายเส้นทางอพยพไปวางไข่ที่ต้นน้ำ นอกจากนี้การเปลี่ยนแปลงของระดับน้ำที่ไม่เป็นธรรมชาติ</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Leatherback Turtle.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">เต่ามะเฟือง (Leatherback Turtle)
+                                        ลักษณะ: เต่าทะเลที่มีขนาดใหญ่ที่สุด กระดองมีลักษณะนิ่มคล้ายหนัง
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: มักตายจากการกิน ขยะพลาสติก (เพราะนึกว่าเป็นแมงกะพรุน) และการถูกรบกวนพื้นที่วางไข่จาก แสงไฟและการท่องเที่ยว</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Whale Shark.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ฉลามวาฬ (Whale Shark)
+                                        ลักษณะ: ปลาที่มีขนาดใหญ่ที่สุดในโลก กินแพลงก์ตอนเป็นอาหาร
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: แม้จะเป็นสัตว์คุ้มครองแต่ยังเผชิญกับ อุบัติเหตุจากเรือท่องเที่ยว (ใบพัดฟัน) และการติด อวนประมง ขนาดใหญ่ นอกจากนี้ขยะขนาดเล็ก (Microplastics) ยังสะสมในตัวจากการกรองกินอาหาร</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Giant Freshwater Stingray.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">กระเบนราหูน้ำจืด (Giant Freshwater Stingray)
+                                        ลักษณะ: ปลากระเบนน้ำจืดที่มีขนาดใหญ่ที่สุดในโลก พบมากในแม่น้ำแม่กลอง
+                                    </p>
+                                    <p style="color: white; margin-top: 10px; margin-bottom: 40px;">รายละเอียดวิกฤต: อ่อนไหวต่อมลพิษมาก เคยเกิดเหตุการณ์ตายหมู่จากการรั่วไหลของ กากน้ำตาลและสารพิษ ลงในแม่น้ำ รวมถึงการสะสมของโลหะหนักในตะกอนดิน</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Siamese Tiger Fish.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลาเสือตอไทย (Siamese Tiger Fish)
+                                        ลักษณะ: ปลาน้ำจืดที่มีลายขวางสีดำพาดลำตัวสีเหลืองทอง สวยงามมาก
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: สูญพันธุ์ไปจากธรรมชาติของไทยเกือบ 100% เนื่องจากถูกจับไปเป็น ปลาสวยงาม อย่างหนักในอดีต ปัจจุบันกรมประมงพยายามเร่งเพาะขยายพันธุ์เพื่อปล่อยคืนสู่ธรรมชาติ</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Hammerhead Shark.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลาฉลามหัวค้อน (Hammerhead Shark)
+                                        ลักษณะ: มีส่วนหัวยื่นออกไปด้านข้างคล้ายค้อน ช่วยให้การมองเห็นและรับสัญญาณไฟฟ้าดีเยี่ยม
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: ตกเป็นเป้าหมายหลักของการ ล่าเพื่อเอาครีบ (หูฉลาม) เนื่องจากเป็นครีบที่มีคุณภาพสูงและราคาแพงมากในตลาดค้าสัตว์น้ำสากล</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Irrawaddy Dolphin.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">โลมาอิรวดี (Irrawaddy Dolphin)
+                                        ลักษณะ: โลมาหัวบาตรหลังเรียบ อาศัยได้ทั้งน้ำจืดและน้ำกร่อย
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: ในทะเลสาบสงขลาเหลืออยู่ไม่ถึง 20 ตัว สาเหตุหลักคือการติด อวนปลากะพง และความเสื่อมโทรมของลุ่มน้ำที่ส่งผลให้ประชากรปลาที่เป็นอาหารลดลง</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Giant Clam.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">หอยมือเสือ (Giant Clam)
+                                        ลักษณะ: หอยฝาคู่ที่มีขนาดใหญ่ที่สุด มีเนื้อเยื่อหลากสีสันจากการพึ่งพาสาหร่าย
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">รายละเอียดวิกฤต: ถูกลักลอบขุดจากแนวปะการังเพื่อนำไป ตกแต่งตู้ปลา และการบริโภคเนื้อตามความเชื่อว่าเป็นยาชูกำลัง ซึ่งการหายไปของมันส่งผลกระทบต่อระบบกรองน้ำในแนวปะการัง</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Seahorse.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ม้าน้ำ (Seahorse)
+                                        ลักษณะ: ปลาที่มีส่วนหัวคล้ายม้า หางม้วนพับได้ ตัวผู้จะเป็นฝ่ายอุ้มท้อง
+                                    </p>
+                                    <p style="color: white; margin-top: 10px; margin-bottom: 60px;">รายละเอียดวิกฤต: ถูกจับจากธรรมชาติปีละหลายล้านตัวเพื่อส่งออกไป ทำยาจีนตากแห้ง และเป็นของที่ระลึก รวมถึงการสูญเสียแหล่งหญ้าทะเลและปะการังที่เป็นบ้าน</p>
+                                </div>
+                            </section>
+                        </section>
+                    </section> 
+                    <div class="text-title-animal">
+                        <h2>สัตว์น้ำใกล้สูญพันธุ์ทั่วโลก</h2>
+                    </div>
+                    <h2 class="text-animal-width-500">สัตว์น้ำใกล้สูญพันธุ์ทั่วโลก</h2>
+                    <section class="box-animal">
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/meaow water.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">สิงโตทะเลออสเตรเลีย (Australian Sea Lion)
+                                        รายละเอียด: เป็นหนึ่งในสัตว์เลี้ยงลูกด้วยนมทางทะเลที่หายากที่สุดในโลก พบได้เฉพาะในออสเตรเลีย
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: ปัญหาหลักคือการเข้าไปติดใน อวนลาก (Trawl nets) และ อวนเหวี่ยง ขณะออกหาอาหาร ทำให้พวกมันจมน้ำตาย นอกจากนี้ยังมีอัตราการสืบพันธุ์ที่ต่ำมาก (ตกลูกทุกๆ 18 เดือน)</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Grey Nurse Shark.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลาฉลามพยาบาลสีเทา (Grey Nurse Shark)
+                                        รายละเอียด: แม้จะมีฟันแหลมคมดูน่ากลัว แต่จริงๆ แล้วเป็นฉลามที่เชื่องและไม่เป็นอันตรายต่อมนุษย์
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: ในอดีตถูกล่าอย่างหนักเพราะ รูปลักษณ์ที่ดูดุร้าย ทำให้นักตกปลาล่าเพื่อความสนุกหรือเพื่อความปลอดภัย ปัจจุบันยังประสบปัญหาติดเบ็ดราวและอวนกั้นหาด</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Hawksbill Turtle.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">เต่ากระ (Hawksbill Turtle)
+                                        รายละเอียด: มีจะงอยปากที่งองุ้มคล้ายปากเหยี่ยว และมีลวดลายกระดองที่สวยงามซ้อนทับกัน
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: ถูกล่าอย่างหนักเพื่อเอา กระดอง ไปทำเครื่องประดับ หวี และกรอบแว่นตา (มักเรียกกันว่า "กระ") รวมถึงการสูญเสียแหล่งอาหารในแนวปะการัง</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Spiny Seahorse.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ม้าน้ำหนาม (Spiny Seahorse)
+                                        รายละเอียด: มีหนามตามตัวเพื่อใช้พรางตัวในแนวปะการังและกอสาหร่าย
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: การถูกทำลายของ แนวปะการังและแหล่งหญ้าทะเล จากกิจกรรมมนุษย์และการทำประมงแบบขุดรากถอนโคน รวมถึงการถูกจับไปทำยาจีนและของที่ระลึก</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Spotted Handfish.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลาแฮนด์ฟิชสีจุด (Spotted Handfish)
+                                        รายละเอียด: ปลาประหลาดที่ใช้ครีบเดินแทนการว่ายน้ำ พบได้ในแทสเมเนียเท่านั้น
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: เผชิญกับ สายพันธุ์รุกราน เช่น "ดาวทะเลแปซิฟิกเหนือ" ที่เข้ามากินไข่ของมันและทำลายพืชน้ำที่เป็นแหล่งวางไข่</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Blue Whale.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">วาฬสีน้ำเงิน (Blue Whale)
+                                        รายละเอียด: สัตว์ที่มีขนาดใหญ่ที่สุดในโลกที่เคยอาศัยอยู่บนโลกใบนี
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: การเปลี่ยนแปลงสภาพภูมิอากาศส่งผลต่อ กระแสน้ำและอุณหภูมิ ทำให้ "คริลล์" (กุ้งฝอยขนาดเล็ก) ซึ่งเป็นอาหารหลักมีจำนวนลดลงอย่างมาก</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Sawfish.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ฉลามฟันเลื่อย (Sawfish)
+                                        รายละเอียด: มีจะงอยปากยาวที่มีซี่ฟันยื่นออกมาคล้ายเลื่อยไม้ ใช้ในการขุดหาอาหารและป้องกันตัว
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: "เลื่อย" ของมันกลายเป็นจุดอ่อน เพราะมักจะไป พันติดกับอวนประมง ได้ง่ายมาก และการสูญเสียพื้นที่ป่าชายเลนที่เป็นแหล่งอนุบาลตัวอ่อน</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Queensland Groper.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">ปลากะรังยักษ์ (Queensland Groper)
+                                        รายละเอียด: ปลากระดูกแข็งที่มีขนาดใหญ่ที่สุดในแนวปะการัง สามารถโตได้ถึง 2.7 เมตร
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: ถูกจับโดย การประมงเชิงพาณิชย์ และการยิงปลาด้วยฉมวก เพราะเป็นปลาขนาดใหญ่ที่ว่ายน้ำช้า ทำให้ตกเป็นเป้าหมายได้ง่าย</p>
+                                </div>
+                            </section>
+                        </section>
+                        <section class="conten-animal">
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Leafy Seadragon.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">มังกรทะเลใบไม้ (Leafy Seadragon)
+                                        รายละเอียด: ญาติของม้าน้ำที่มีระยางค์ยื่นออกมาคล้ายใบไม้รอบตัว เพื่อพรางตัวกับสาหร่าย
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: อ่อนไหวต่อ มลพิษจากการระบายน้ำเสีย และขยะจากเขตเมืองลงสู่ทะเล ซึ่งทำลายคุณภาพน้ำและแหล่งที่อยู่อาศัยของมัน</p>
+                                </div>
+                            </section>
+                            <section class="box-content-animal">
+                                <div class="box-content-title">
+                                    <h2>สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                </div>
+                                <h2 class="box-content-title-width-400" style="margin-top: 10px;">สัตว์ที่ใกล้สูญพันธุ์</h2>
+                                <div class="box-content-img">
+                                    <img src="image/Triton’s Trumpet.jpg" alt="" width="150px" height="150px" style="border-radius: 10px; border: solid rgb(255, 255, 255, 0.5);">
+                                </div>
+                                <div class="box-content">
+                                    <p style="color: white;">หอยสังข์แตร (Triton’s Trumpet)
+                                        รายละเอียด: หอยฝาเดียวขนาดใหญ่ที่เป็นผู้ล่าตามธรรมชาติของ "ดาวมงกุฎหนาม" (ศัตรูของปะการัง)
+                                    </p>
+                                    <p style="color: white; margin-top: 10px;">วิกฤต: ถูกมนุษย์เก็บสะสม เปลือกหอย ที่สวยงามเพื่อไปขายเป็นของที่ระลึกและการประดับตกแต่ง ทำให้สมดุลในแนวปะการังเสียไป</p>
+                                </div>
+                            </section>
+                        </section>
+                    </section>
+                    <div class="text-title-animal">
+                        <h1>มากูวิธีช่วยสัตว์เหล่านั้นกัน</h1>
+                    </div>
+                    <h1 class="text-animal-width-500">มากูวิธีช่วยสัตว์เหล่านั้นกัน</h1>
+                    <section class="box-text-content-to-held">
+                        <div class="name-Creator">
+                            <div class="name-text-content-to-held">
+                                <h2>วิธีป้องกันและช่วยสัตว์ในน้ำ</h2>
+                            </div>
+                            <div class="box-text-to-held" style="margin-bottom: 30px;">
+                                <p>1. ลดการใช้พลาสติกแบบใช้ครั้งเดียวทิ้ง
+                                พลาสติกเป็นเพชฌฆาตเงียบในมหาสมุทร สัตว์น้ำมักเข้าใจผิดว่าถุงพลาสติกคือแมงกะพรุน หรือกินไมโครพลาสติกเข้าไปจนสะสมในร่างกาย การเปลี่ยนมาใช้ถุงผ้าหรือกระบอกน้ำช่วยลดขยะที่จะไหลลงสู่แหล่งน้ำได้มหาศาลครับ</p>
+                                <p>2. เลือกทานอาหารทะเลที่ยั่งยืน (Sustainable Seafood)
+                                เลือกซื้ออาหารทะเลจากแหล่งที่ประมงอย่างรับผิดชอบ ไม่ใช้เครื่องมือทำลายล้าง และหลีกเลี่ยงการสนับสนุนเมนูจากสัตว์หายาก เช่น ฉลาม หรือ เต่าทะเล</p>
+                                <p>3. ไม่สนับสนุนผลิตภัณฑ์จากสัตว์น้ำหายาก
+                                การซื้อเปลือกหอยสวยงาม ปะการัง หรือเครื่องประดับจากกระดองเต่า/ฟันฉลาม คือการกระตุ้นให้เกิดการล่าและทำลายระบบนิเวศโดยตรงครับ "ไม่มีคนซื้อ ก็ไม่มีคนล่า"</p>
+                                <p>4. ลดการใช้สารเคมีในบ้านและสวน
+                                น้ำยาทำความสะอาดหรือปุ๋ยเคมีที่สุดท้ายจะถูกชะล้างลงท่อระบายน้ำ มักจะไหลไปรวมกันที่แม่น้ำและทะเล สารเหล่านี้ทำให้เกิดปรากฏการณ์น้ำเปลี่ยนสี (Eutrophication) ซึ่งแย่งออกซิเจนจากสัตว์น้ำจนพวกมันตายได้</p>
+                                <p>5. เข้าร่วมหรือสนับสนุนกิจกรรมเก็บขยะชายหาด
+                                หากมีโอกาส การไปร่วมอาสาสมัครเก็บขยะช่วยลดความเสี่ยงที่สัตว์น้ำจะไปติดกับดักขยะ หรือกินเศษซากเหล่านั้นเข้าไปครับ</p>
+                                <p>6. ท่องเที่ยวเชิงอนุรักษ์
+                                เวลาไปดำน้ำหรือเที่ยวทะเล อย่าสัมผัสสัตว์น้ำหรือเหยียบปะการัง เพราะปะการังคือบ้านและแหล่งอนุบาลสัตว์น้ำที่เปราะบางมาก หากบ้านพัง สัตว์ก็อยู่ไม่ได้ครับ</p>
+                                <p>7. ใช้ครีมกันแดดที่เป็นมิตรต่อปะการัง (Reef Safe)
+                                สารเคมีบางชนิดในครีมกันแดด เช่น Oxybenzone ทำให้ปะการังฟอกขาวและขัดขวางการเจริญเติบโตของสัตว์วัยอ่อน ควรเลือกสูตรที่เป็น Non-nano Zinc Oxide แทนนะครับ</p>
+                                <p>8. สนับสนุนองค์กรอนุรักษ์
+                                หากคุณไม่มีเวลาลงพื้นที่ การบริจาคเงินหรือสนับสนุนแคมเปญของ NGO ที่ทำงานด้านการปกป้องสัตว์น้ำ (เช่น WWF หรือมูลนิธิท้องถิ่น) ก็เป็นพลังขับเคลื่อนที่สำคัญมาก</p>
+                                <p>9. ลดการปล่อยก๊าซคาร์บอน
+                                ภาวะโลกร้อนทำให้อุณหภูมิน้ำทะเลสูงขึ้นและน้ำทะเลเป็นกรด ซึ่งส่งผลกระทบต่อสัตว์น้ำโดยตรง การประหยัดพลังงานในชีวิตประจำวันจึงเป็นการช่วยสัตว์น้ำทางอ้อมที่ยั่งยืนที่สุด</p>
+                                <p>10. ช่วยเป็นกระบอกเสียงและให้ความรู้
+                                แชร์ข้อมูลเรื่องสัตว์น้ำใกล้สูญพันธุ์ให้เพื่อนหรือครอบครัวฟัง เมื่อคนรอบตัวตระหนักถึงปัญหา พฤติกรรมการบริโภคและการอนุรักษ์ในวงกว้าง</p>
+                            </div>
+                        </div>
+                    </section>
+            </section>
+        </main>
+        <main class="box-move4 move-4 ">
+            <div class="box-title-Creator">
+                <div class="text-title-Creator">
+                    <h1>รายชื่อผู้จัดทำ/ทีมผู้พัฒนา</h1>
+                </div>
+            </div>
+            <section class="contener-Creator">
+                <section class="box-Creator" style="margin-bottom: 50%;">
+                    <div class="text-title-box-Creator">
+                        <h2>รายชื่อผู้จัดทำจากมหาวิทยาลัย</h2>
+                    </div>
+                    <h2 class="text-h1-width-400" style="margin-top: 10px; margin-bottom: 10px;">รายชื่อผู้จัดทำจากมหาวิทยาลัย</h2>
+                    <div class="text-title-box-Creator">
+                        <h3>RMUTT University</h3>
+                    </div>
+                    <h3 class="text-h3-width-400" style="margin-top: 10px; margin-bottom: 10px;">RMUTT University</h3>
+                    <div class="name-Creator" style="margin-bottom: 5%;">
+                        <h3>นาย ภาคิน พฤกษ์วังขาว คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย อิทธิพงศ์ สุขสงวน คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย อนุภัทร ลับดีพะเนา คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย จักรกฤษฌ์ ทองจันทร์ คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย สรวิศ โตตะเคียร คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย กรวิชญ์ ชัยชูโชติ คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นางสาว ธนภรณ์ อัตตะสาระ คณะวิศวกรรมศาสตร์ สาขาวิศวะอิเล็กทรอนิคและโทรคมนาคม</h3>
+                        <hr>
+                        <h3>นาย ธนภูมิ ทองดี คณะวิศวกรรมศาสตร์ สาขาวิศวะคอมพิวเตอร์</h3>
+                        <hr>
+                        <h3>นาย รัฐศาสตร์ เพชรพาณิชย์สกุล คณะวิศวกรรมศาสตร์ สาขาวิศวะกรรมเตรื่องกลระบบราง</h3>
+                        <hr>
+                    </div>
+                </section>
+            </section>
+        </main>
+        <main class="box-move5 move-5">
+             <section class="flix">
+                <section class="box-about">
+                    <section class="about-content">
+                        <div class="title-about">
+                            <h1>แหล่งที่มาของข้อมูลอ้างอิง</h1>
+                        </div>
+                        <div class="text-about-content" style="margin-bottom: 20%;">
+                            <h2 style="margin-bottom: 10px; color: white;">
+                                แหล่งที่มาของข้อมูลอ้างอิง
+                            </h2>
+                            <div class="text-about">
+                                <ul>
+                                <li>IUCN Red List of Threatened Species (2026): ข้อมูลสถานะสัตว์ป่าทั่วโลก<a href="https://www.iucnredlist.org/">https://www.iucnredlist.org/</a></li>
+                                <li>World Wildlife Fund (WWF) - Marine Species<a href="https://www.worldwildlife.org/species/directory?direction=desc&sort=extinction_status">https://www.worldwildlife.org/species/directory?direction=desc&sort=extinction_status</a></li>
+                                <li>Marine Conservation Institute - MPAtlas<a href="https://mpatlas.org/">https://mpatlas.org/</a></li>
+                                <li>กรมทรัพยากรทางทะเลและชายฝั่ง (DMCR):<a href="เว็บไซต์: https://km.dmcr.go.th/">https://km.dmcr.go.th/</a></li>
+                                <li>กรมประมง (Department of Fisheries):<a href="https://dof-fishbase.fisheries.go.th/Home/productpage/">https://dof-fishbase.fisheries.go.th/Home/productpage/</a></li>
+                                <li>WWF Thailand:<a href="https://wwf.or.th/">https://wwf.or.th/</a></li>
+                            </ul>
+                            </div>
+                        </div>
+                    </section>
+                </section>
+            </section>
+        </main>
+    </main>
+    </div>
+    
+    <script>
+    const box_move1 = document.querySelector('.box-move1');
+    const about = document.querySelector('.about');
+    const box_move2 = document.querySelector('.box-move2');
+    const home = document.querySelector('.home');
+    const move2 = document.querySelector('.move-2');
+    const content = document.querySelector('.content');
+    const box_move3 = document.querySelector('.box-move3');
+    const move3 = document.querySelector('.move-3');
+    const Creator = document.querySelector('.Creator');
+    const move4 = document.querySelector('.move-4');
+    const box_move4 = document.querySelector('.box-move4');
+    const box_move5 = document.querySelector('.box-move5');
+    const move5 = document.querySelector('.move-5');
+    const Reference = document.querySelector('.Reference');
+    const cmain_body = document.querySelector('.main-body');
+    const main = document.querySelector('.main');
+    const main_body_fix = document.querySelector('.main-body-fix');
+    const body = document.querySelector('.body');
+    const body_for = document.querySelector('.body-for');
+    const overflow_x_none = document.querySelector('overflow_x_none');
+    const overflow_y_auto = document.querySelector('overflow_y_auto');
+    const overflow_y = document.querySelector('overflow-y');
+
+    //
+    about.addEventListener('click', ()=>{
+        box_move1.classList.add('active');
+    });
+    about.addEventListener('click',()=>{
+        box_move2.classList.add('move-1');
+    });
+    about.addEventListener('click',()=>{
+        box_move2.classList.remove('move-2');
+    });
+    about.addEventListener('click',()=>{
+        box_move2.classList.remove('active');
+    });
+    about.addEventListener('click',()=>{
+        box_move4.classList.add('move-2');
+    });
+    about.addEventListener('click',()=>{
+        box_move4.classList.remove('move-1');
+    });
+    about.addEventListener('click',()=>{
+        box_move3.classList.remove('active');
+    });
+    about.addEventListener('click',()=>{
+        box_move4.classList.add('move-2');
+    });
+    about.addEventListener('click',()=>{
+        box_move5.classList.add('move-2');
+    });
+    about.addEventListener('click',()=>{
+        box_move4.classList.remove('active');
+    });
+    about.addEventListener('click',()=>{
+        overflow_y.classList.remove('overflow_y_auto');
+    });
+    about.addEventListener('click',()=>{
+        overflow_y.classList.add('overflow_x_none');
+    });
+
+
+
+    about.addEventListener('click',()=>{
+        main.classList.add('main-body-fix');
+    });
+    about.addEventListener('click',()=>{
+        main.classList.remove('main-body');
+    });
+    about.addEventListener('click',()=>{
+        body.classList.remove('body-for-content');
+    });
+    about.addEventListener('click',()=>{
+        body_for.classList.add('body');
+    });
+
+    //
+    home.addEventListener('click',()=>{
+        box_move1.classList.remove('active');
+    });
+    home.addEventListener('click',()=>{
+        box_move3.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        box_move3.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        box_move2.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        box_move2.classList.remove('active');
+    });
+    home.addEventListener('click', ()=>{
+        box_move3.classList.add('move-2');
+    });
+    home.addEventListener('click', ()=>{
+        box_move4.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        box_move3.classList.remove('active');
+    });
+    home.addEventListener('click',()=>{
+        box_move5.classList.remove('move-1');
+    });
+    home.addEventListener('click',()=>{
+        box_move5.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        box_move4.classList.remove('active');
+    });
+    home.addEventListener('click',()=>{
+        box_move4.classList.add('move-2');
+    });
+    home.addEventListener('click',()=>{
+        overflow_y.classList.remove('overflow_y_auto');
+    });
+    home.addEventListener('click',()=>{
+        overflow_y.classList.add('overflow_x_none');
+    });
+
+
+
+
+    //
+    home.addEventListener('click',()=>{
+        body.classList.remove('body-for-content');
+    });
+    home.addEventListener('click',()=>{
+        body_for.classList.add('body');
+    });
+
+    //
+    about.addEventListener('click',()=>{
+        box_move3.classList.remove('move-1');
+    });
+    about.addEventListener('click',()=>{
+        move3.classList.add('box-move3');
+    });
+    home.addEventListener('click',()=>{
+        box_move1.classList.remove('active');
+    });
+    home.addEventListener('click', ()=>{
+        box_move2.classList.remove('move-1');
+    });
+    home.addEventListener('click', ()=>{
+        box_move2.classList.add('move-2');
+    });
+    home.addEventListener('click', ()=>{
+        box_move2.classList.add('move-2');
+    });
+
+    //
+    content.addEventListener('click',()=>{
+        box_move3.classList.add('move-1');
+    });
+    content.addEventListener('click',()=>{
+        box_move3.classList.remove('move-3');
+    });
+    content.addEventListener('click',()=>{
+        box_move2.classList.add('active');
+    });
+    content.addEventListener('click',()=>{
+        move3.classList.remove('box-move3');
+    });
+    content.addEventListener('click',()=>{
+        box_move1.classList.add('active');
+    });
+    content.addEventListener('click',()=>{
+        box_move3.classList.remove('move-2');
+    });
+    content.addEventListener('click',()=>{
+        box_move4.classList.add('move-2');
+    });
+    content.addEventListener('click',()=>{
+        box_move3.classList.remove('active');
+    });
+    content.addEventListener('click',()=>{
+        box_move5.classList.add('move-2');
+    });
+    content.addEventListener('click',()=>{
+        box_move4.classList.remove('active');
+    });
+    content.addEventListener('click',()=>{
+        box_move3.classList.remove('active');
+    });
+
+    content.addEventListener('click',()=>{
+        main.classList.add('main-body-fix');
+    });
+    content.addEventListener('click',()=>{
+        main.classList.remove('main-body');
+    });
+    content.addEventListener('click',()=>{
+        body.classList.remove('body-for-content');
+    });
+    content.addEventListener('click',()=>{
+        body_for.classList.add('body');
+    });
+    content.addEventListener('click',()=>{
+        body.classList.remove('body');
+    });
+    content.addEventListener('click',()=>{
+        body_for.classList.add('body-for-content');
+    });
+    content.addEventListener('click',()=>{
+        overflow_y.classList.remove('overflow_x_none');
+    });
+    content.addEventListener('click',()=>{
+        overflow_y.classList.add('overflow_y_auto');
+    });
+
+
+    //
+    Creator.addEventListener('click',()=>{
+        box_move4.classList.add('move-1');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move4.classList.remove('move-4');
+    });
+    Creator.addEventListener('click',()=>{
+        move4.classList.remove('box-move4');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move4.classList.remove('move-2');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move3.classList.add('active');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move2.classList.add('active');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move1.classList.add('active');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move5.classList.add('move-5');
+    });
+    Creator.addEventListener('click',()=>{
+        box_move4.classList.remove('active');
+    });
+    Creator.addEventListener('click',()=>{
+        body.classList.remove('body-for-content');
+    });
+    Creator.addEventListener('click',()=>{
+        body_for.classList.add('body');
+    });
+    Creator.addEventListener('click',()=>{
+        main.classList.add('main-body-fix');
+    });
+    Creator.addEventListener('click',()=>{
+        main.classList.remove('main-body');
+    });
+    Creator.addEventListener('click',()=>{
+        overflow_y.classList.remove('overflow_y_auto');
+    });
+    Creator.addEventListener('click',()=>{
+        overflow_y.classList.add('overflow_x_none');
+    });
+
+    // 
+    Reference.addEventListener('click',()=>{
+        box_move5.classList.add('move-1');
+    });
+    Reference.addEventListener('click',()=>{
+        box_move5.classList.remove('move-5');
+    });
+    Reference.addEventListener('click',()=>{
+        move5.classList.remove('box-move5');
+    });
+    Reference.addEventListener('click',()=>{
+        box_move5.classList.remove('move-2');
+    });
+    Reference.addEventListener('click',()=>{
+        move4.classList.add('active');
+    });
+    Reference.addEventListener('click',()=>{
+        move3.classList.add('active');
+    });
+    Reference.addEventListener('click',()=>{
+        move2.classList.add('active');
+    });
+    Reference.addEventListener('click',()=>{
+        box_move1.classList.add('active');
+    });
+    Reference.addEventListener('click',()=>{
+        body.classList.remove('body-for-content');
+    });
+    Reference.addEventListener('click',()=>{
+        body_for.classList.add('body');
+    });
+    Reference.addEventListener('click',()=>{
+        main.classList.add('main-body-fix');
+    });
+    Reference.addEventListener('click',()=>{
+        main.classList.remove('main-body');
+    });
+    Reference.addEventListener('click',()=>{
+        overflow_y.classList.remove('overflow_y_auto');
+    });
+    Reference.addEventListener('click',()=>{
+        overflow_y.classList.add('overflow_x_none');
+    });
+    </script>
+</body>
+</html>
